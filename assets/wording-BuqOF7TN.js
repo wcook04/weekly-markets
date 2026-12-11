@@ -1,0 +1,1 @@
+var e=(e,t)=>e.replace(/\{(\w+)\}/g,(e,n)=>n in t?String(t[n]):e);function t(t,n){let r=(r,i)=>{let a=r.indexOf(`.`),o=a<0?t?.[r]:t?.[r.slice(0,a)]?.[r.slice(a+1)];if(typeof o!=`string`)throw Error(`${n}: roles.wording has no ${r}`);return i?e(o,i):o};return Object.assign(r,{has:e=>{try{return r(e),!0}catch{return!1}}})}export{t};
