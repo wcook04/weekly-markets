@@ -1,1 +1,0 @@
-import{n as e,t}from"./jsx-runtime-Am8b9ysO.js";import{Q as n}from"./index-S7iv3lyR.js";import{n as r}from"./QuietRow-RWrUTffy.js";var i=e(),a=n(),o=t();function s({says:e,children:t}){let{tip:n,bind:s}=r();return e?(0,o.jsxs)(o.Fragment,{children:[(0,i.cloneElement)(t,s({title:e})),n&&(0,a.createPortal)(n,document.body)]}):t}export{s as t};
