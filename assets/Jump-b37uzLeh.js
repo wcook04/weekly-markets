@@ -1,1 +1,0 @@
-import{n as e,r as t}from"./router-Pv-6Swvo.js";import{r as n}from"./QuietRow-Co1Lnk86.js";import{t as r}from"./jsx-runtime-Am8b9ysO.js";var i=r();function a({to:r,from:a,children:o,...s}){return(0,i.jsx)(`a`,{...s,href:e(r),onClick:e=>{s.onClick?.(e),n(e)&&(e.preventDefault(),t(r,{from:{href:window.location.hash||`#/`,label:a}}))},children:o})}export{a as t};
