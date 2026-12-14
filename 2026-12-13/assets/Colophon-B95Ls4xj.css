@@ -1,0 +1,1 @@
+.colophon{max-width:var(--measure);margin-top:var(--space-8);padding-bottom:var(--space-5);font-family:var(--font-sans);font-size:var(--fs-sm);line-height:var(--lh-ui);color:var(--ink-3);text-wrap:pretty}.colophon__link{white-space:nowrap}.colophon[data-short]{max-width:none;margin:0;padding:0}
