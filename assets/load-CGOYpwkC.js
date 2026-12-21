@@ -1,0 +1,1 @@
+import{St as e}from"./index-BWB_CkDb.js";function t(){let t=e(`terminal:report`,async e=>{if(!e.hasTerminal(`report`))return null;let t=await e.terminal(`report`);return t?.format===`market-report/1`?t:null});return{report:t.data,error:t.error}}export{t};
