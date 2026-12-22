@@ -1,1 +1,0 @@
-import{d as e}from"./use-Bb0PKWBe.js";var t=e();function n({pick:e,children:n}){return e?(0,t.jsx)(`span`,{className:`cite num`,role:`button`,tabIndex:0,title:`Show the source rows`,onClick:t=>{t.stopPropagation(),e()},onKeyDown:t=>{t.key===`Enter`&&(t.stopPropagation(),e())},children:n}):(0,t.jsx)(`span`,{className:`num`,children:n})}export{n as t};
