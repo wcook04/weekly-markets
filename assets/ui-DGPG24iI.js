@@ -1,1 +1,0 @@
-import{t as e}from"./Val-DuoBah73.js";import{d as t}from"./use-BrPbdI6_.js";var n=t();function r({at:t,onPick:r,children:i}){return(0,n.jsx)(e,{pick:t&&(()=>r(t.x,t.y)),children:i})}var i=[`January`,`February`,`March`,`April`,`May`,`June`,`July`,`August`,`September`,`October`,`November`,`December`];function a(e){return i[Number(e.slice(5,7))-1]??e}export{a as n,r as t};
