@@ -1,0 +1,1 @@
+[["terminal/standings-history#points[{reading}]",{"each":true,"places":true,"about":"Each measure's readings, oldest first, as a date and a value in the measure's own unit; null where a reading is missing","fields":[{"name":"date","type":"text","means":"The day, month or quarter of each reading"},{"name":"value","type":"text","means":"The reading"}]}]]

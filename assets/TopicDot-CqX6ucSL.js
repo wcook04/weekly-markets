@@ -1,0 +1,1 @@
+import{a as e}from"./topic-CDxdlnqD.js";import{t}from"./jsx-runtime-gzR6375A.js";var n=t();function r({group:t,topic:r}){let i=r??e(t);return i?(0,n.jsx)(`span`,{className:`topic-dot`,"data-topic":i,"aria-hidden":`true`,style:{marginRight:`0.5em`}}):null}export{r as t};

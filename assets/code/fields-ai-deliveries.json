@@ -1,0 +1,1 @@
+[["terminal/analysis-chips#deliveries.quarters",{"each":false,"about":"Chips delivered in each quarter. One row a quarter and one column a designer, in million H100 equivalents. A value is missing before Epoch AI starts to track that designer.","fields":[{"name":"date","type":"text[]","means":"The day, month or quarter of each reading"}]}]]
