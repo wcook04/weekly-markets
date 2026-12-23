@@ -1,1 +1,0 @@
-import{o as e}from"./use-Bs4Niof2.js";function t(t){let n=e(`topic.panel:`+t,async e=>Object.hasOwn(await e.catalogue(),t)?(e.hasFile(`depth.json`)?await e.history(t):await e.dataset(t)).select({order:[[`date`,`asc`]]}):null);return{rows:n.data??null,error:n.error,missing:!n.loading&&!n.error&&n.data===null}}export{t};
