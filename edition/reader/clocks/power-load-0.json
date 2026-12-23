@@ -1,1 +1,1 @@
-[{"by":{"area":"ERCOT"},"count":15,"date":"2026-12-20","last_valid":{},"offset":28,"previous":26,"state":"unchanged"},{"by":{"area":"PJM"},"count":15,"date":"2026-12-20","last_valid":{},"offset":29,"previous":27,"state":"unchanged"}]
+[{"by":{"area":"ERCOT"},"count":15,"date":"2026-12-21","last_valid":{},"offset":28,"previous":26,"state":"advanced"},{"by":{"area":"PJM"},"count":15,"date":"2026-12-21","last_valid":{},"offset":29,"previous":27,"state":"advanced"}]
