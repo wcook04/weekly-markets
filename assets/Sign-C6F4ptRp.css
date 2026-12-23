@@ -1,0 +1,1 @@
+.sign{vertical-align:-.24em;flex:none;width:1.3em;height:1.3em}.sign circle{fill:var(--up)}.sign.wrong circle{fill:var(--down)}.sign path{fill:none;stroke:var(--panel);stroke-width:2.4px;stroke-linecap:round;stroke-linejoin:round}.sign.wrong path{stroke:#fff}

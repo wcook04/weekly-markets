@@ -1,1 +1,0 @@
-import{o as e}from"./use-BqzNvQQQ.js";function t(){return e(`terminal:breadth`,e=>e.terminal(`breadth`))}export{t};

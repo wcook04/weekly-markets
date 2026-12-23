@@ -1,0 +1,1 @@
+import{t as e}from"./jsx-runtime-gzR6375A.js";var t=e(),n=({right:e})=>(0,t.jsxs)(`svg`,{className:`sign `+(e?`right`:`wrong`),viewBox:`0 0 20 20`,"aria-hidden":`true`,children:[(0,t.jsx)(`circle`,{cx:`10`,cy:`10`,r:`10`}),(0,t.jsx)(`path`,{d:e?`M5.6 10.4l3 3 5.8-6.4`:`M6.6 6.6l6.8 6.8M13.4 6.6l-6.8 6.8`})]});export{n as t};
