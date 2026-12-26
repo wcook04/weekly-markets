@@ -1,0 +1,1 @@
+import{o as e}from"./use-CbDeN00o.js";function t(){return e(`terminal:breadth`,e=>e.terminal(`breadth`))}export{t};
