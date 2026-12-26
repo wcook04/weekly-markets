@@ -4,15 +4,15 @@
 
 [![The site's first page](https://wcook04.github.io/weekly-markets/share.png)](https://wcook04.github.io/weekly-markets/)
 
-A report on the world's markets and economies, charts on each topic, and the figures behind them. The figures come from 34 publishers, such as the US Treasury, the Federal Reserve, the European Central Bank and the US Securities and Exchange Commission. This edition is dated 23 December 2026.
+A report on the world's markets and economies, charts on each topic, and the figures behind them. The figures come from 34 publishers, such as the US Treasury, the Federal Reserve, the European Central Bank and the US Securities and Exchange Commission. This edition is dated 26 December 2026.
 
 Press “?” beside a chart to read what it shows, which files and programs it was made from, its data and its code. [How it works](https://wcook04.github.io/weekly-markets/#/how) follows one number from the publisher's file to the page.
 
-Will Cook chose the subjects, the publishers and the rules for what comes first. He built the site with two AI coding tools, Claude Code and Codex. Programs calculate every figure. An AI model, Claude Opus 5.6, writes the sentences of the report from the figures that the programs have calculated.
+Will Cook chose the subjects, the publishers and the rules for what comes first. He built the site with two AI coding tools, Claude Code and Codex. Programs calculate every figure.
 
 ## Use the data
 
-Two files hold 706 series with 919,901 dated values, from 1 January 1947 to 23 December 2026.
+Two files hold 720 series with 956,282 dated values, from 1 January 1947 to 26 December 2026.
 
 | File | One row for each |
 | --- | --- |
