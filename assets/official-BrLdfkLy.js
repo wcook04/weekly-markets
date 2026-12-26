@@ -1,0 +1,1 @@
+import{o as e}from"./use-wsv_yJVy.js";function t(t){let n=e(t&&`terminal:official-${t}`,e=>e.terminal(`official-${t}`).catch(()=>null));return{data:n.data??null,loading:n.loading,missing:!!t&&!n.loading&&!n.data}}export{t};
