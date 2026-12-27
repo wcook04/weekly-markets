@@ -1,0 +1,1 @@
+import{o as e}from"./use-D7RYwcLV.js";import{h as t,i as n,y as r}from"./preload-helper-CEGnvXs0.js";function i(i){let a=e(i&&`terminal:official-${i}`,e=>e.terminal(`official-${i}`).catch(()=>null));return r(n(),{data:t(`data`,a.data??null,a,`data`),loading:t(`loading`,a.loading,a,`loading`),missing:t(`missing`,!!i&&!a.loading&&!a.data,a,`loading`,a,`data`)})}export{i as t};
