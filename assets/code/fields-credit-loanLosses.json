@@ -1,1 +1,1 @@
-[]
+[["terminal/analysis-topics#credit.in_a_row[]",{"each":false,"about":"","fields":[{"name":"loan","type":"text","means":"Kind of loan"},{"name":"delinquency","type":"number","means":"Quarters in a row that the overdue share has risen. Below zero when it has fallen."},{"name":"net_charge_off","type":"number","means":"Quarters in a row that the share written off has risen. Below zero when it has fallen."}]}]]

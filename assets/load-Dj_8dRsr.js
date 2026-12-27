@@ -1,1 +1,0 @@
-import{o as e}from"./use-D7RYwcLV.js";import{h as t,i as n,y as r}from"./preload-helper-CEGnvXs0.js";function i(){let i=e(`terminal:report`,async e=>{if(!e.hasTerminal(`report`))return null;let t=await e.terminal(`report`);return t?.format===`market-report/1`?t:null});return r(n(),{report:t(`report`,i.data,i,`data`),error:t(`error`,i.error,i,`error`)})}export{i as t};

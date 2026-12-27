@@ -1,1 +1,0 @@
-[["terminal/board-{market}#points",{"each":true,"about":"Each reading as a pair: its date and its value","fields":[{"name":"date","type":"text","means":"The day, month or quarter of each reading"},{"name":"value","type":"number","means":"The reading"},{"name":"exact_value","type":"text","means":""},{"name":"observed_at","type":"text","means":""}]}]]

@@ -1,1 +1,1 @@
-[["terminal/made-tables#example.rows[]",{"each":false,"about":"What it gives: the year, then the average of each of the three series, the latest year first","fields":[]}]]
+[["terminal/made-tables#example.rows[]",{"each":false,"about":"What it gives: a year and the average of each of the three series in it, the latest year first","fields":[{"name":"year","type":"number","means":"Year averaged"},{"name":"averages","type":"object[]","means":"Average of each series over the year. Null for a series with no value in it."}]}]]

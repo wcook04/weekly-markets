@@ -1,1 +1,1 @@
-[]
+[["terminal/analysis-topics#credit.lending",{"each":false,"about":"","fields":[{"name":"date","type":"text","means":"Last day of the latest week"},{"name":"loans","type":"number","means":"Growth in US bank loans over a year, per cent. Null across a week whose level leapt by more than a twentieth."},{"name":"deposits","type":"number","means":"Growth in US bank deposits over a year, per cent"},{"name":"loans_before","type":"number","means":"Growth in US bank loans over the year before, per cent"}]}]]
