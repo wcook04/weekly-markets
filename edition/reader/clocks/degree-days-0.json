@@ -1,1 +1,1 @@
-[{"by":{"series":"Cooling degree days"},"count":114,"date":"2026-12-21","last_valid":{},"offset":226,"previous":224,"state":"unchanged"},{"by":{"series":"Heating degree days"},"count":114,"date":"2026-12-21","last_valid":{},"offset":227,"previous":225,"state":"unchanged"}]
+[{"by":{"series":"Cooling degree days"},"count":114,"date":"2026-12-24","last_valid":{},"offset":226,"previous":224,"state":"advanced"},{"by":{"series":"Heating degree days"},"count":114,"date":"2026-12-24","last_valid":{},"offset":227,"previous":225,"state":"advanced"}]
