@@ -1,1 +1,0 @@
-.cm-unit{color:var(--faint);font-size:var(--fs-s);line-height:1.2;display:block}@container rowp (width<=32em){.cm-futures .rowp-c.cm-day{display:none}}.cm-futures .rowp-row>.rowp-name{white-space:nowrap}.tk-page:where(:not(.qs-main *))[data-topic=commodities] .tk-grid{grid-auto-rows:auto}
