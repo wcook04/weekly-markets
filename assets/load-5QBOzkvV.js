@@ -1,0 +1,1 @@
+import{m as e}from"./use-DbXs7dly.js";import{C as t,i as n,v as r}from"./preload-helper-BsQSjXoc.js";function i(){let i=e(`terminal:report`,async e=>{if(!e.hasTerminal(`report`))return null;let t=await e.terminal(`report`);return t?.format===`market-report/1`?t:null});return t(n(),{report:r(`report`,i.data,i,`data`),error:r(`error`,i.error,i,`error`)})}export{i as t};
