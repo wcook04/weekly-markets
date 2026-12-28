@@ -1,1 +1,0 @@
-import{m as e}from"./use-BIeeTl10.js";function t(){return e(`terminal:breadth`,e=>e.terminal(`breadth`))}export{t};

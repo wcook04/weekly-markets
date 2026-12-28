@@ -1,1 +1,0 @@
-import{m as e}from"./use-BIeeTl10.js";import{S as t,_ as n,r}from"./mark-DCa4isC4.js";function i(i){let a=e(i&&`terminal:official-${i}`,e=>e.terminal(`official-${i}`).catch(()=>null));return t(r(),{data:n(`data`,a.data??null,a,`data`),loading:n(`loading`,a.loading,a,`loading`),missing:n(`missing`,!!i&&!a.loading&&!a.data,a,`loading`,a,`data`)})}export{i as t};
