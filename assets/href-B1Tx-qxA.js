@@ -1,1 +1,0 @@
-import{i as e}from"./router-o047ZmtJ.js";var t=(t,n={})=>e(`series`,[t],n);export{t};

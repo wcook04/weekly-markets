@@ -1,1 +1,0 @@
-import{n as e}from"./jsx-runtime-nzoIKRj6.js";function t({pick:t,children:n}){return t?e(`span`,{className:`cite num`,role:`button`,tabIndex:0,title:`Show the source rows`,onClick:e=>{e.stopPropagation(),t()},onKeyDown:e=>{e.key===`Enter`&&(e.stopPropagation(),t())},children:n}):e(`span`,{className:`num`,children:n})}export{t};

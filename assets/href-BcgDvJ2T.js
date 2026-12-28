@@ -1,0 +1,1 @@
+import{i as e}from"./router-Cgl8tBHC.js";var t=(t,n={})=>e(`series`,[t],n);export{t};

@@ -1,1 +1,0 @@
-import{t as e}from"./Val-DCAExzJa.js";import{a as t}from"./words-BM0EjJLG.js";import{E as n,b as r,d as i}from"./preload-helper-BL4oPQer.js";import{n as a}from"./jsx-runtime-nzoIKRj6.js";function o({at:t,onPick:n,children:r}){return a(e,{pick:t&&(()=>i(n(t.x,t.y),!0,362175,t,`x`,t,`y`)),children:r})}function s(e){return t[Number(n(r(e,`slice`,5,7)))-1]??e}export{s as n,o as t};
