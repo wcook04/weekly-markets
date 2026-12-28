@@ -19,7 +19,7 @@ Two files hold 704 series with 906,651 dated values, from 1 January 1947 to 27 D
 | [`series.csv`](https://wcook04.github.io/weekly-markets/edition/tables/series.csv) | series: what it measures, its unit, how often it comes, its publisher and its terms of use |
 | [`readings.parquet`](https://wcook04.github.io/weekly-markets/edition/tables/readings.parquet) | dated value: the series, the date and the value |
 
-These lines load the second file and print yearly averages of the US Treasury 10-year yield (%), Brent crude oil, spot (US$ a barrel) and EUR/USD (US dollars per EUR). The latest year is averaged up to the date of this edition.
+These lines load the second file and print yearly averages of the US Treasury 10-year yield (%), Brent crude oil, spot (US$ a barrel) and EUR/USD (US dollars per euro). The latest year is averaged up to the date of this edition.
 
 ```python
 import pandas as pd

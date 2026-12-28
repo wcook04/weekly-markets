@@ -1,0 +1,1 @@
+import{n as e,r as t}from"./jsx-runtime-CkNqZo20.js";var n=({right:n})=>t(`svg`,{className:`sign `+(n?`right`:`wrong`),viewBox:`0 0 20 20`,"aria-hidden":`true`,children:[e(`circle`,{cx:`10`,cy:`10`,r:`10`}),e(`path`,{d:n?`M5.6 10.4l3 3 5.8-6.4`:`M6.6 6.6l6.8 6.8M13.4 6.6l-6.8 6.8`})]});export{n as t};

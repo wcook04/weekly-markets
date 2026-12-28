@@ -1,1 +1,0 @@
-import{o as e}from"./use-BSJwaPQ3.js";import{m as t,r as n,y as r}from"./mark-C0j2x-na.js";function i(i){let a=e(i&&`terminal:official-${i}`,e=>e.terminal(`official-${i}`).catch(()=>null));return r(n(),{data:t(`data`,a.data??null,a,`data`),loading:t(`loading`,a.loading,a,`loading`),missing:t(`missing`,!!i&&!a.loading&&!a.data,a,`loading`,a,`data`)})}export{i as t};
