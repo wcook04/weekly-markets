@@ -1,0 +1,2 @@
+import{a as e,o as t,r as n,t as r}from"./Made-Dvjzjunr.js";import{C as i,i as a,l as o,v as s}from"./preload-helper-BsQSjXoc.js";import{n as c,r as l}from"./jsx-runtime-B8rGvP98.js";var u=n=>i(a(),{path:`Python`,language:`Python`,from:[1],lines:s(`lines`,e(n,t(n)),n,null,n,null),uses:[]});function d({label:e,lines:t,className:i}){let a=t.join(`
+`);return l(`figure`,{className:`md-cell`+(i?` `+i:``),children:[l(`figcaption`,{children:[c(`span`,{children:o(e,e,248157,e,null)}),c(r,{text:()=>a})]}),c(n,{code:u(a),wrap:!0})]})}export{d as t};
