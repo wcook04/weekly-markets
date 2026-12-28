@@ -1,1 +1,0 @@
-import{m as e}from"./use-DbXs7dly.js";function t(){return e(`terminal:breadth`,e=>e.terminal(`breadth`))}export{t};

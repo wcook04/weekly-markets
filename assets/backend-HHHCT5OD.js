@@ -1,0 +1,1 @@
+import{m as e}from"./use-B53tV4u2.js";function t(){return e(`terminal:breadth`,e=>e.terminal(`breadth`))}export{t};

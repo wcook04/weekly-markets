@@ -1,0 +1,1 @@
+import{at as e}from"./index-B8aNQY5v.js";import{n as t}from"./jsx-runtime-BkGz9F9s.js";function n({group:n,topic:r}){let i=r??e(n);return i?t(`span`,{className:`topic-dot`,"data-topic":i,"aria-hidden":`true`,style:{marginRight:`0.5em`}}):null}export{n as t};
