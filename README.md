@@ -19,7 +19,7 @@ Two files hold 704 series with 906,207 dated values, from 1 January 1947 to 27 D
 | [`series.csv`](https://wcook04.github.io/weekly-markets/edition/tables/series.csv) | series: what it measures, its unit, how often it comes, its publisher and its terms of use |
 | [`readings.parquet`](https://wcook04.github.io/weekly-markets/edition/tables/readings.parquet) | dated value: the series, the date and the value |
 
-These lines load the second file and print yearly averages of the US Treasury 10-year yield (%), Brent crude oil, spot (US$ a barrel) and EUR/USD (US dollars per euro). The latest year is averaged up to the date of this edition.
+These lines load the second file and print yearly averages of the US 10-year yield (%), Brent crude oil, spot (US$ a barrel) and Euro against the dollar (US dollars per euro). The latest year is averaged up to the date of this edition.
 
 ```python
 import pandas as pd
@@ -27,7 +27,7 @@ import pandas as pd
 readings = pd.read_parquet('https://wcook04.github.io/weekly-markets/edition/tables/readings.parquet')
 three = readings[readings.series.isin(['curve-us-par-10y', 'eia-brent', 'eurusd'])]
 table = three.pivot(index='date', columns='series', values='value')
-table.groupby(lambda day: day.year).mean().round(2).tail(10)[::-1]
+table.groupby(lambda day: day.year).mean().round(3).sort_index(ascending=False).head(10)
 ```
 
 ```sql
@@ -37,7 +37,7 @@ PIVOT (
   FROM read_parquet('https://wcook04.github.io/weekly-markets/edition/tables/readings.parquet')
   WHERE series IN ('curve-us-par-10y', 'eia-brent', 'eurusd')
 )
-ON series USING round(avg(value), 2)
+ON series USING round(avg(value), 3)
 ORDER BY year DESC LIMIT 10
 ```
 

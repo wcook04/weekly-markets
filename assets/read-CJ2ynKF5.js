@@ -1,0 +1,1 @@
+import{m as e}from"./use-Nv8_xSqM.js";var t=()=>e(`terminal:track-record`,async e=>e.hasFile(`terminal/track-record.json`)?await e.file(`terminal/track-record`):null),n={met:`On target`,narrow:`Too narrow`,wide:`Too wide`,few:`Too few readings`},r=e=>100*e.inside/e.count;export{r as n,t as r,n as t};
