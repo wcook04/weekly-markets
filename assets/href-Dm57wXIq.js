@@ -1,0 +1,1 @@
+import{i as e}from"./router-DZI4c5dK.js";var t=(t,n={})=>e(`series`,[t],n);export{t};

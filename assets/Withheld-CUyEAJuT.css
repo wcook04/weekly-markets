@@ -1,0 +1,1 @@
+.wh-mark{min-width:0;height:1.5em;color:var(--faint);font-size:var(--fs-s);letter-spacing:.01em;white-space:nowrap;text-overflow:ellipsis;background:repeating-linear-gradient(135deg, color-mix(in oklab, var(--text) 5%, transparent) 0 1px, transparent 1px 6px);border-radius:3px;align-items:center;padding:0 .7em;display:flex;overflow:hidden}

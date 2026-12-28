@@ -1,0 +1,1 @@
+import{E as e}from"./mark-DCa4isC4.js";var t=e(),n=e=>(addEventListener(`resize`,e),()=>removeEventListener(`resize`,e)),r=()=>(0,t.useSyncExternalStore)(n,()=>innerWidth),i=()=>(0,t.useSyncExternalStore)(n,()=>innerHeight);export{r as n,i as t};
