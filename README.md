@@ -4,7 +4,7 @@
 
 [![The site's first page](https://wcook04.github.io/weekly-markets/share.png)](https://wcook04.github.io/weekly-markets/)
 
-A report on the world's markets and economies, charts on each topic, and the figures behind them. The figures come from 34 publishers, such as the US Treasury, the Federal Reserve, the European Central Bank and the US Securities and Exchange Commission. This edition is dated 28 December 2026.
+A report on the world's markets and economies, charts on each topic, and the figures behind them. The figures come from 34 publishers, such as the US Treasury, the Federal Reserve, the European Central Bank and the US Securities and Exchange Commission. This edition is dated 29 December 2026.
 
 Press “?” beside a chart to read what it shows, which files and programs it was made from, its data and its code. [How it works](https://wcook04.github.io/weekly-markets/#/how) follows one number from the publisher's file to the page.
 
@@ -12,7 +12,7 @@ Will Cook chose the subjects, the publishers and the rules for what comes first.
 
 ## Use the data
 
-Two files hold 705 series with 912,970 dated values, from 1 January 1939 to 28 December 2026.
+Two files hold 705 series with 912,970 dated values, from 1 January 1939 to 29 December 2026.
 
 | File | One row for each |
 | --- | --- |
