@@ -1,1 +1,0 @@
-import{et as e}from"./index-CDNSYZOt.js";import{n as t}from"./jsx-runtime-BfgbPLTl.js";function n({group:n,topic:r}){let i=r??e(n);return i?t(`span`,{className:`topic-dot`,"data-topic":i,"aria-hidden":`true`,style:{marginRight:`0.5em`}}):null}export{n as t};

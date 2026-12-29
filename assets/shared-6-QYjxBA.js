@@ -1,0 +1,1 @@
+var e=`Contracts in futures alone are taken away from futures and options together, and the result is divided by futures and options together.`,t=`Loans and leases are divided by deposits for each group of banks.`;export{e as n,t};

@@ -1,0 +1,1 @@
+var e=[`on change`,`each change`,`each price cap`],t=t=>e.some(e=>!!t?.startsWith(e));export{t};

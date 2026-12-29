@@ -1,0 +1,1 @@
+import{k as e}from"./preload-helper-DupmindE.js";var t=e();function n(e){let n,r,i=()=>r??=e().then(e=>n=e,e=>{throw r=void 0,e}),a=(0,t.lazy)(()=>n?{then:e=>e(n)}:i());return Object.assign(a,{preload:i})}export{n as t};
