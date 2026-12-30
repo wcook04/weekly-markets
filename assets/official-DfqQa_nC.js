@@ -1,1 +1,0 @@
-import{m as e}from"./use-DPZNFQHc.js";import{i as t,w as n,y as r}from"./preload-helper-DupmindE.js";function i(i){let a=e(i&&`terminal:official-${i}`,e=>e.terminal(`official-${i}`).catch(()=>null));return n(t(),{data:r(`data`,a.data??null,a,`data`),loading:r(`loading`,a.loading,a,`loading`),missing:r(`missing`,!!i&&!a.loading&&!a.data,a,`loading`,a,`data`)})}export{i as t};
