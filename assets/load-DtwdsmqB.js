@@ -1,0 +1,1 @@
+import{m as e}from"./use-CvcmReOZ.js";import{i as t,w as n,y as r}from"./preload-helper-DupmindE.js";function i(){let i=e(`terminal:report`,async e=>{if(!e.hasTerminal(`report`))return null;let t=await e.terminal(`report`);return t?.format===`market-report/1`?t:null});return n(t(),{report:r(`report`,i.data,i,`data`),error:r(`error`,i.error,i,`error`)})}export{i as t};
