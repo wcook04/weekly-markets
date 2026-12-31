@@ -1,0 +1,1 @@
+import{T as e}from"./renew-1fE47bgi.js";var t={googl:`var(--series-1)`,msft:`var(--series-2)`,meta:`var(--series-3)`,orcl:`var(--series-4)`,amzn:`var(--series-5)`},n=n=>t[e(n,`toLowerCase`)]??`var(--series-6)`,r=.5;export{n,r as t};

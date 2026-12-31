@@ -1,0 +1,1 @@
+import{I as e,t}from"./renew-1fE47bgi.js";import{n,r,t as i}from"./jsx-runtime-D4lI-NKQ.js";var a=e();function o({or:e,known:o=!1}){let[s,c]=(0,a.useState)(o);return r(i.Fragment,{children:[n(`button`,{type:`button`,className:`failed-again`,onClick:()=>{t().then(t=>{t||(c(!0),e?.())})},children:`Load it again`}),s&&` The site can’t be reached at the moment.`]})}export{o as t};

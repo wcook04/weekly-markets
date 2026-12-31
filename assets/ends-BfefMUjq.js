@@ -1,0 +1,1 @@
+import{rn as e}from"./index-Dk1RKW1L.js";import{T as t}from"./renew-1fE47bgi.js";var n=(e,t)=>e.dates.filter((n,r)=>(e.change[t]?.[r]??null)!==null);function r(n,r,i){let a=i===`day`?r:t(new Date(Date.parse(r)-7*e).toISOString(),`slice`,0,10),o=n.findLast(e=>e<=r),s=n.findLast(e=>i===`day`?e<a:e<=a);return s&&o&&s<o&&(i===`week`||o===r)?{from:s,to:o}:null}export{r as n,n as t};

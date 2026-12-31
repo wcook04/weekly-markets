@@ -1,1 +1,0 @@
-var e=e=>String(e).replace(/[[\]%~#|=]/g,e=>`%`+e.charCodeAt(0).toString(16)),t=t=>`terminal/ai_energy#series[${e(t)}].level.value`,n=(t,n)=>`terminal/ai_energy#series[${e(t)}].points[${n}][#1]`,r=t=>`terminal/board#instruments[${e(t)}].level`,i=(t,n,r)=>`grids/${t}#values[${e(r)}~${e(n)}]`;export{n as a,t as i,e as n,r,i as t};

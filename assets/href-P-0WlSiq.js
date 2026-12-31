@@ -1,0 +1,1 @@
+import{a as e}from"./router-BPA-Y9fi.js";var t=(t,n={})=>e(`series`,[t],n);export{t};

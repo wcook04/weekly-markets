@@ -1,1 +1,0 @@
-import{N as e}from"./renew-BpiJ_R2v.js";var t=e(),n=e=>(addEventListener(`resize`,e),()=>removeEventListener(`resize`,e)),r=()=>(0,t.useSyncExternalStore)(n,()=>innerWidth),i=()=>(0,t.useSyncExternalStore)(n,()=>innerHeight);export{r as n,i as t};

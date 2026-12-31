@@ -1,0 +1,1 @@
+var e=`https://github.com/wcook04/weekly-markets/issues/new`;export{e as t};
