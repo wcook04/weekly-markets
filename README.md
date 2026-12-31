@@ -12,7 +12,7 @@ Will Cook chose the subjects, the publishers and the rules for what comes first.
 
 ## Use the data
 
-Two files hold 704 series with 907,956 dated values, from 1 January 1939 to 31 December 2026.
+Two files hold 704 series with 908,019 dated values, from 1 January 1939 to 31 December 2026.
 
 | File | One row for each |
 | --- | --- |
