@@ -1,0 +1,1 @@
+import{i as e,n as t}from"./router-DBjXokg7.js";var n=t=>e(`links`,t===`days`?[]:[t]),r=(t,n)=>e(`links`,[t],{x:n}),i=(t,n,r)=>e(`links`,[t],{x:n,y:r}),a=(n,r)=>t(e(`links`,n.rest,{...n.q,all:r}),!r),o=(n,r)=>t(e(`links`,n.rest,{...n.q,pair:r}),!r||!!n.q.pair);export{a,n as i,r as n,i as r,o as t};
