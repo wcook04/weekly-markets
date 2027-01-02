@@ -1,1 +1,1 @@
-[{"by":{"series":"Freight"},"count":34,"date":"2026-10-01","last_valid":{},"offset":66,"previous":64,"state":"unchanged"},{"by":{"series":"Passenger"},"count":34,"date":"2026-10-01","last_valid":{},"offset":67,"previous":65,"state":"unchanged"}]
+[{"by":{"series":"Freight"},"count":22,"date":"2026-10-01","last_valid":{},"offset":42,"previous":40,"state":"unchanged"},{"by":{"series":"Passenger"},"count":22,"date":"2026-10-01","last_valid":{},"offset":43,"previous":41,"state":"unchanged"}]

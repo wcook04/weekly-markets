@@ -1,0 +1,1 @@
+import{h as e}from"./use-DptEqme7.js";var t=e=>e.part(`breadth`,`now`);function n(){return e(`part:breadth.now`,t)}export{n,t};

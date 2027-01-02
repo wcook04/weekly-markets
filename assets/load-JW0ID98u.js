@@ -1,1 +1,0 @@
-import{h as e}from"./use-BQfnfq_n.js";import{k as t,s as n,w as r}from"./renew-1fE47bgi.js";function i(){let i=e(`terminal:report`,async e=>{if(!e.hasTerminal(`report`))return null;let t=await e.terminal(`report`);return t?.format===`market-report/1`?t:null});return t(n(),{report:r(`report`,i.data,i,`data`),error:r(`error`,i.error,i,`error`)})}export{i as t};
